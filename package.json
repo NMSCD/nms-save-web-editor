@@ -27,7 +27,7 @@
     "@vueuse/core": "^14.4.0",
     "oxfmt": "^0.82.0",
     "oxlint": "^1.79.0",
-    "oxlint-tsgolint": "^7.0.2009",
+    "oxlint-tsgolint": "^7.1.2000",
     "quasar": "^2.35.5",
     "sass": "^2.1.0",
     "typescript": "^6.0.3",
